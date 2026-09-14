@@ -1,7 +1,4 @@
-![My Developer Banner](./assets/banner.png)
 
-
-</br>
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?size=30&color=00F7FF&font=Fira+Code&duration=400&pause=2000&center=true&width=900&lines=Frontend+Engineer;Next.js+Developer)](https://git.io/typing-svg)
 
