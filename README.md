@@ -10,7 +10,7 @@
 
 - <img src="https://api.iconify.design/lucide/settings.svg?color=%233B82F6" width="16" align="absmiddle"/> My go-to technologies: `Next.js, React, TypeScript, Express.js, Drizzle ORM`
 - <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%233B82F6" width="16" align="absmiddle"/> Learning Full-Stack Engineering at Next Level Bootcamp while building industry-standard web applications
-- <img src="https://api.iconify.design/lucide/badge-check.svg?color=%233B82F6" width="16" align="absmiddle"/> Preparing myself for my first Full-Stack Developer role (remote) while improving my English communication and soft skills
+- <img src="https://api.iconify.design/lucide/badge-check.svg?color=%233B82F6" width="16" align="absmiddle"/> Preparing myself for my first Full-Stack Developer role (remote) while improving soft skills
 - <img src="https://api.iconify.design/lucide/youtube.svg?color=%233B82F6" width="16" align="absmiddle"/> Following Web Dev Simplified and JavaScript Mastery every day on YouTube
 - <img src="https://api.iconify.design/lucide/sparkles.svg?color=%233B82F6" width="16" align="absmiddle"/> Exploring `Docker, AI Engineering, LangChain, RAG, and AI Agents` to expand my skills beyond traditional web development
 
