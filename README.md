@@ -92,13 +92,3 @@ You can also explore my [LinkedIn activity](https://www.linkedin.com/) to get a 
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=asgorfaiyaz&langs_count=4&theme=dark)](https://github-stats-extended.vercel.app/api/top-langs?username=asgorfaiyaz&langs_count=4&theme=dark)
 </div>
-
-## 💡 My Approach to Development
-
-I've consistently invested an average of **10–12 hours daily** in learning, coding, building projects, and improving my engineering skills.
-
-I believe becoming a good software engineer requires more than learning programming languages and frameworks. It requires understanding problems, writing maintainable code, learning engineering practices, taking ownership, and continuously adapting.
-
-I'm also actively embracing AI-assisted development. I regularly use Claude Code and explore how AI tools and agents can improve productivity, development workflows, and problem-solving.
-
-While I'm still at the beginning of my professional career, I believe my practical project experience, consistency, and commitment to continuous learning have helped me build a strong technical foundation.
