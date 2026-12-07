@@ -74,16 +74,6 @@ I'm currently progressing through this program while continuing to build project
 
 Learn more about the program: [Programming Hero – Next Level](https://next.programming-hero.com/en)
 
-## 💡 My Approach to Development
-
-I've consistently invested an average of **10–12 hours daily** in learning, coding, building projects, and improving my engineering skills.
-
-I believe becoming a good software engineer requires more than learning programming languages and frameworks. It requires understanding problems, writing maintainable code, learning engineering practices, taking ownership, and continuously adapting.
-
-I'm also actively embracing AI-assisted development. I regularly use Claude Code and explore how AI tools and agents can improve productivity, development workflows, and problem-solving.
-
-While I'm still at the beginning of my professional career, I believe my practical project experience, consistency, and commitment to continuous learning have helped me build a strong technical foundation.
-
 ## 🎯 What I'm Looking For
 
 I'm ready to take the next step in my career and grow with an engineering team as a **Full-Stack Developer or Backend Developer**.
@@ -92,7 +82,7 @@ I'm particularly interested in my first professional opportunity, including remo
 
 You can also explore my [LinkedIn activity](https://www.linkedin.com/) to get a better understanding of my learning journey, consistency, and dedication to software development.
 
-**I'm looking for an opportunity to turn the skills I've spent nearly two years developing into meaningful contributions to a real engineering team.**
+**I'm looking for an opportunity to turn the skills I've spent nearly 1.5 years developing into meaningful contributions to a real engineering team.**
 
 <div align="center">
   <h2><img src="https://api.iconify.design/lucide/bar-chart-2.svg?color=%233B82F6" width="24" align="absmiddle"/> GitHub Stats</h2>
@@ -102,3 +92,13 @@ You can also explore my [LinkedIn activity](https://www.linkedin.com/) to get a 
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=asgorfaiyaz&langs_count=4&theme=dark)](https://github-stats-extended.vercel.app/api/top-langs?username=asgorfaiyaz&langs_count=4&theme=dark)
 </div>
+
+## 💡 My Approach to Development
+
+I've consistently invested an average of **10–12 hours daily** in learning, coding, building projects, and improving my engineering skills.
+
+I believe becoming a good software engineer requires more than learning programming languages and frameworks. It requires understanding problems, writing maintainable code, learning engineering practices, taking ownership, and continuously adapting.
+
+I'm also actively embracing AI-assisted development. I regularly use Claude Code and explore how AI tools and agents can improve productivity, development workflows, and problem-solving.
+
+While I'm still at the beginning of my professional career, I believe my practical project experience, consistency, and commitment to continuous learning have helped me build a strong technical foundation.
