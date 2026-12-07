@@ -12,12 +12,12 @@ I'm a fast learner who enjoys exploring new technologies, improving engineering 
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?size=30&color=F7F7F7&font=Fira+Code&duration=200&pause=1000&center=true&repeat=false&width=900&lines=%F0%9F%94%A5+What+I'm+Up+To)](https://git.io/typing-svg)
 
-- <img src="https://api.iconify.design/lucide/code-2.svg?color=%233B82F6" width="16" align="absmiddle"/> Working across **PERN and MERN stacks**, with TypeScript as my primary language.
-- <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%233B82F6" width="16" align="absmiddle"/> Enrolled in Programming Hero's **Next Level Software Development with AI Engineering Bootcamp (Batch 8)**.
-- <img src="https://api.iconify.design/lucide/container.svg?color=%233B82F6" width="16" align="absmiddle"/> Expanding my skills in **Docker** and modern development and deployment practices.
-- <img src="https://api.iconify.design/lucide/sparkles.svg?color=%233B82F6" width="16" align="absmiddle"/> Incorporating **Claude Code** into my daily development workflow while exploring AI engineering and agentic development.
-- <img src="https://api.iconify.design/lucide/book-open.svg?color=%233B82F6" width="16" align="absmiddle"/> Continuously learning from experienced developers and creators, including Web Dev Simplified and JavaScript Mastery.
-- <img src="https://api.iconify.design/lucide/briefcase-business.svg?color=%233B82F6" width="16" align="absmiddle"/> Open to my first professional opportunity as a **Full-Stack Developer or Backend Developer**, particularly in remote-friendly teams.
+- Working across **PERN and MERN stacks**, with TypeScript as my primary language.
+- Enrolled in **Programming Hero's Next Level Software Development with AI Engineering Bootcamp (Batch 8)**.
+- Expanding my development and deployment skills by learning **Docker**.
+- Integrating **Claude Code** into my daily workflow and exploring AI engineering and agentic development.
+- Learning senior-level engineering practices from Web Dev Simplified and JavaScript Mastery on YouTube.
+- Seeking my first professional role as a **Full-Stack or Backend Developer**, preferably remote.
 
 </br>
 
